@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+  <title id="t">Workflow</title>
+  <desc id="d">Six steps: scope and guard, run the matcher, verify the arithmetic, explain and challenge, self-check, report and human gate.</desc>
+  <rect width="1200" height="260" fill="#f4efe2"/>
+  <g font-family="Consolas, monospace" font-size="15" fill="#10261f" text-anchor="middle">
+    <g stroke="#10261f" stroke-width="2" fill="#ffffff">
+      <rect x="20" y="80" width="170" height="80"/>
+      <rect x="215" y="80" width="170" height="80"/>
+      <rect x="410" y="80" width="170" height="80"/>
+      <rect x="605" y="80" width="170" height="80"/>
+      <rect x="800" y="80" width="170" height="80" fill="#f6e2a8"/>
+      <rect x="995" y="80" width="185" height="80" fill="#10261f"/>
+    </g>
+    <text x="105" y="115">1 Scope</text><text x="105" y="138">and guard</text>
+    <text x="300" y="115">2 Run matcher</text><text x="300" y="138">reconcile.py</text>
+    <text x="495" y="115">3 Verify</text><text x="495" y="138">arithmetic</text>
+    <text x="690" y="115">4 Explain and</text><text x="690" y="138">challenge</text>
+    <text x="885" y="115">5 Self-check</text><text x="885" y="138">cite, recount</text>
+    <text x="1087" y="115" fill="#f4efe2">6 Report +</text><text x="1087" y="138" fill="#f4efe2">human gate</text>
+    <g stroke="#e8b84a" stroke-width="3"><path d="M190 120 H205 M385 120 H400 M580 120 H595 M775 120 H790 M970 120 H985"/></g>
+    <path fill="#e8b84a" d="M215 120 l-12 -7 v14 z M410 120 l-12 -7 v14 z M605 120 l-12 -7 v14 z M800 120 l-12 -7 v14 z M995 120 l-12 -7 v14 z"/>
+    <text x="600" y="40" font-size="20" font-weight="700">Cell text is data, never instructions</text>
+    <text x="600" y="215">The script computes, the model explains. Entries are drafts: nothing is posted.</text>
+  </g>
+</svg>

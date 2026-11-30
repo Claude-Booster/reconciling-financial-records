@@ -1,0 +1,14 @@
+ref,date,amount,description
+B1,2026-03-01,1200.00,ACME CORP INV 1001
+B2,2026-03-02,-450.00,RENT MARCH
+B3,2026-03-05,-89.90,STAPLES OFFICE
+B4,2026-03-04,300.00,Brightway Ltd
+B5,2026-03-05,-120.00,Utilities Q1
+B6,2026-03-06,750.00,Deposit Invoice 1003
+B7,2026-03-07,-75.00,Software subscription
+B8,2026-04-06,-60.00,Courier Fastway
+B9,2026-03-10,-45.30,Vendor payment Delta
+B10,2026-03-12,-200.00,Consulting Nova
+B11,2026-03-31,-12.00,Monthly account fee
+B12,2026-03-04,-33.11,Aquarius Cafe Lunch
+B13,2026-03-20,88.00,Unknown deposit

@@ -1,0 +1,373 @@
+{
+  "tool": {
+    "name": "reconcile.py",
+    "version": "0.1.0",
+    "config_schema": 1
+  },
+  "inputs": {
+    "ledger": {
+      "sha256": "6e16fd058da8f22e7fc5c87a12be4d79bf071a69ec56519024ab21d8e1c3b9de",
+      "valid_rows": 14,
+      "rejected_rows": 0,
+      "total": "1966.70"
+    },
+    "bank": {
+      "sha256": "b724155786a3b7f4fc0b4b215d20cf639bcd77fad18b7f9858d876795159fc6c",
+      "valid_rows": 13,
+      "rejected_rows": 0,
+      "total": "1252.69"
+    }
+  },
+  "summary": {
+    "difference_ledger_minus_bank": "714.01",
+    "matched_groups": 9,
+    "matched_variance": "0.01",
+    "unmatched_ledger": 4,
+    "unmatched_bank": 4,
+    "unmatched_ledger_total": "684.70",
+    "unmatched_bank_total": "-29.30",
+    "unmatched_by_category": {
+      "bank_fee": 1,
+      "missing_in_bank": 1,
+      "missing_in_ledger": 1,
+      "possible_duplicate": 1,
+      "possible_transposition": 2,
+      "timing_difference": 2
+    },
+    "arithmetic_check": {
+      "explained_difference": "714.01",
+      "passes": true
+    }
+  },
+  "matches": [
+    {
+      "id": "M001",
+      "pass": "exact",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        2
+      ],
+      "bank_lines": [
+        2
+      ],
+      "ledger_amount": "1200.00",
+      "bank_amount": "1200.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": 0.45
+    },
+    {
+      "id": "M002",
+      "pass": "exact",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        3
+      ],
+      "bank_lines": [
+        3
+      ],
+      "ledger_amount": "-450.00",
+      "bank_amount": "-450.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": 1.0
+    },
+    {
+      "id": "M003",
+      "pass": "exact",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        5
+      ],
+      "bank_lines": [
+        5
+      ],
+      "ledger_amount": "300.00",
+      "bank_amount": "300.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": 0.5143
+    },
+    {
+      "id": "M004",
+      "pass": "exact",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        6
+      ],
+      "bank_lines": [
+        6
+      ],
+      "ledger_amount": "-120.00",
+      "bank_amount": "-120.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": 1.0
+    },
+    {
+      "id": "M005",
+      "pass": "exact",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        9
+      ],
+      "bank_lines": [
+        8
+      ],
+      "ledger_amount": "-75.00",
+      "bank_amount": "-75.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": 1.0
+    },
+    {
+      "id": "M006",
+      "pass": "exact",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        12
+      ],
+      "bank_lines": [
+        11
+      ],
+      "ledger_amount": "-200.00",
+      "bank_amount": "-200.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": 1.0
+    },
+    {
+      "id": "M007",
+      "pass": "tolerant",
+      "confidence": "high",
+      "ambiguous": false,
+      "ledger_lines": [
+        4
+      ],
+      "bank_lines": [
+        4
+      ],
+      "ledger_amount": "-89.90",
+      "bank_amount": "-89.90",
+      "variance": "0.00",
+      "max_date_gap_days": 2,
+      "similarity": 0.3784
+    },
+    {
+      "id": "M008",
+      "pass": "fuzzy",
+      "confidence": "medium",
+      "ambiguous": false,
+      "ledger_lines": [
+        15
+      ],
+      "bank_lines": [
+        13
+      ],
+      "ledger_amount": "-33.10",
+      "bank_amount": "-33.11",
+      "variance": "0.01",
+      "max_date_gap_days": 0,
+      "similarity": 1.0
+    },
+    {
+      "id": "M009",
+      "pass": "many_to_one",
+      "confidence": "medium",
+      "ambiguous": false,
+      "ledger_lines": [
+        7,
+        8
+      ],
+      "bank_lines": [
+        7
+      ],
+      "ledger_amount": "750.00",
+      "bank_amount": "750.00",
+      "variance": "0.00",
+      "max_date_gap_days": 0,
+      "similarity": null
+    }
+  ],
+  "unmatched": [
+    {
+      "category": "possible_transposition",
+      "item": {
+        "source": "ledger",
+        "line": 11,
+        "ref": "L10",
+        "date": "2026-03-10",
+        "amount": "-54.30",
+        "description": "Vendor payment Delta"
+      },
+      "note": "",
+      "counterpart": {
+        "source": "bank",
+        "line": 10,
+        "ref": "B9",
+        "date": "2026-03-10",
+        "amount": "-45.30",
+        "description": "Vendor payment Delta"
+      },
+      "confidence": "medium",
+      "delta": "-9.00",
+      "date_gap_days": 0
+    },
+    {
+      "category": "possible_duplicate",
+      "item": {
+        "source": "ledger",
+        "line": 13,
+        "ref": "L12",
+        "date": "2026-03-12",
+        "amount": "-200.00",
+        "description": "Consulting Nova"
+      },
+      "note": "repeats line 12",
+      "counterpart": null,
+      "confidence": "medium"
+    },
+    {
+      "category": "missing_in_bank",
+      "item": {
+        "source": "ledger",
+        "line": 14,
+        "ref": "L13",
+        "date": "2026-03-15",
+        "amount": "999.00",
+        "description": "Invoice 1009 Lumen"
+      },
+      "note": "",
+      "counterpart": null,
+      "confidence": "high"
+    },
+    {
+      "category": "timing_difference",
+      "item": {
+        "source": "ledger",
+        "line": 10,
+        "ref": "L9",
+        "date": "2026-03-28",
+        "amount": "-60.00",
+        "description": "Courier Fastway"
+      },
+      "note": "",
+      "counterpart": {
+        "source": "bank",
+        "line": 9,
+        "ref": "B8",
+        "date": "2026-04-06",
+        "amount": "-60.00",
+        "description": "Courier Fastway"
+      },
+      "confidence": "medium",
+      "delta": "0.00",
+      "date_gap_days": 9
+    },
+    {
+      "category": "possible_transposition",
+      "item": {
+        "source": "bank",
+        "line": 10,
+        "ref": "B9",
+        "date": "2026-03-10",
+        "amount": "-45.30",
+        "description": "Vendor payment Delta"
+      },
+      "note": "",
+      "counterpart": {
+        "source": "ledger",
+        "line": 11,
+        "ref": "L10",
+        "date": "2026-03-10",
+        "amount": "-54.30",
+        "description": "Vendor payment Delta"
+      },
+      "confidence": "medium",
+      "delta": "9.00",
+      "date_gap_days": 0
+    },
+    {
+      "category": "missing_in_ledger",
+      "item": {
+        "source": "bank",
+        "line": 14,
+        "ref": "B13",
+        "date": "2026-03-20",
+        "amount": "88.00",
+        "description": "Unknown deposit"
+      },
+      "note": "",
+      "counterpart": null,
+      "confidence": "high"
+    },
+    {
+      "category": "bank_fee",
+      "item": {
+        "source": "bank",
+        "line": 12,
+        "ref": "B11",
+        "date": "2026-03-31",
+        "amount": "-12.00",
+        "description": "Monthly account fee"
+      },
+      "note": "",
+      "counterpart": null,
+      "confidence": "high"
+    },
+    {
+      "category": "timing_difference",
+      "item": {
+        "source": "bank",
+        "line": 9,
+        "ref": "B8",
+        "date": "2026-04-06",
+        "amount": "-60.00",
+        "description": "Courier Fastway"
+      },
+      "note": "",
+      "counterpart": {
+        "source": "ledger",
+        "line": 10,
+        "ref": "L9",
+        "date": "2026-03-28",
+        "amount": "-60.00",
+        "description": "Courier Fastway"
+      },
+      "confidence": "medium",
+      "delta": "0.00",
+      "date_gap_days": 9
+    }
+  ],
+  "rejected": [],
+  "flags": [],
+  "gaps": [],
+  "decision_log": [
+    {
+      "pass": "exact",
+      "new_matches": 6
+    },
+    {
+      "pass": "tolerant",
+      "new_matches": 1
+    },
+    {
+      "pass": "fuzzy",
+      "new_matches": 1
+    },
+    {
+      "pass": "many_to_one",
+      "new_matches": 1
+    },
+    {
+      "pass": "one_to_many",
+      "new_matches": 0
+    }
+  ]
+}

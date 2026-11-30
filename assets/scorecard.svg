@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="t d">
+  <title id="t">Scorecard</title>
+  <desc id="d">63 of 63 tests passed, SkillSpector static scan 0 findings, risk 0 SAFE, 6 eval scenarios.</desc>
+  <rect width="900" height="330" fill="#f4efe2"/>
+  <g font-family="Consolas, monospace" fill="#10261f">
+    <text x="40" y="55" font-size="28" font-weight="700">reconciling-financial-records: scorecard</text>
+    <g stroke="#10261f" stroke-width="2" fill="#ffffff">
+      <rect x="40" y="90" width="240" height="150"/>
+      <rect x="330" y="90" width="240" height="150"/>
+      <rect x="620" y="90" width="240" height="150"/>
+    </g>
+    <text x="160" y="160" font-size="54" font-weight="700" text-anchor="middle">63/63</text>
+    <text x="160" y="200" font-size="16" text-anchor="middle">unit tests passed</text>
+    <text x="450" y="160" font-size="54" font-weight="700" text-anchor="middle">0 / SAFE</text>
+    <text x="450" y="200" font-size="16" text-anchor="middle">SkillSpector static scan</text>
+    <text x="450" y="222" font-size="16" text-anchor="middle">0 findings, risk 0</text>
+    <text x="740" y="160" font-size="54" font-weight="700" text-anchor="middle">6</text>
+    <text x="740" y="200" font-size="16" text-anchor="middle">eval scenarios</text>
+    <text x="40" y="285" font-size="16">Scan: static mode, full folder, no baseline. LLM stage run by the coordinator.</text>
+  </g>
+</svg>

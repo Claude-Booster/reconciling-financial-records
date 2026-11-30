@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Reconciling Financial Records</title>
+  <desc id="d">Banner: a ledger and a bank statement go in, matched groups and categorized reconciling items come out.</desc>
+  <rect width="1200" height="300" fill="#10261f"/>
+  <rect x="0" y="0" width="12" height="300" fill="#e8b84a"/>
+  <text x="60" y="110" font-family="Georgia, serif" font-size="40" font-weight="700" fill="#f4efe2">Reconciling Financial Records</text>
+  <text x="60" y="160" font-family="Consolas, monospace" font-size="22" fill="#a9c7ba">ledger vs bank: match, explain, prove the arithmetic</text>
+  <text x="60" y="200" font-family="Consolas, monospace" font-size="22" fill="#a9c7ba">decimal maths, audit trail, no posting without a human</text>
+  <text x="60" y="262" font-family="Consolas, monospace" font-size="18" fill="#e8b84a">#finance  #agent-skills  #secure-by-default  #reasoning</text>
+  <g transform="translate(850 55)" fill="none" stroke="#e8b84a" stroke-width="3">
+    <rect x="0" y="0" width="120" height="190"/>
+    <rect x="180" y="0" width="120" height="190"/>
+    <path d="M0 40 H120 M0 80 H120 M0 120 H120 M0 160 H120 M180 40 H300 M180 80 H300 M180 120 H300 M180 160 H300"/>
+    <path d="M120 60 H180 M120 100 H180 M120 140 H180" stroke-dasharray="8 6"/>
+  </g>
+</svg>

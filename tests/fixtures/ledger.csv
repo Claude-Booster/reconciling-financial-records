@@ -1,0 +1,15 @@
+ref,date,amount,description
+L1,2026-03-01,1200.00,Invoice 1001 Acme Corp
+L2,2026-03-02,-450.00,Rent March
+L3,2026-03-03,-89.90,Office supplies Staples
+L4,2026-03-04,300.00,Invoice 1002 Brightway
+L5,2026-03-05,-120.00,Utilities Q1
+L6,2026-03-06,500.00,Invoice 1003 part A
+L7,2026-03-06,250.00,Invoice 1003 part B
+L8,2026-03-07,-75.00,Software subscription
+L9,2026-03-28,-60.00,Courier Fastway
+L10,2026-03-10,-54.30,Vendor payment Delta
+L11,2026-03-12,-200.00,Consulting Nova
+L12,2026-03-12,-200.00,Consulting Nova
+L13,2026-03-15,999.00,Invoice 1009 Lumen
+L14,2026-03-04,-33.10,Aquarius Cafe Lunch

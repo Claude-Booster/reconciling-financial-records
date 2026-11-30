@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "bank_fee": "Bank-only small item whose description matches a fee keyword",
+    "possible_duplicate": "Row repeats another row on the same side (same date, amount, description)",
+    "possible_transposition": "Opposite-side unmatched row whose amount has the same digits in a different order",
+    "timing_difference": "Opposite-side unmatched row with the same amount but a date gap beyond the match window",
+    "amount_difference": "Opposite-side unmatched row within timing_max_days with a very similar description but a different amount",
+    "missing_in_bank": "Ledger row with no bank counterpart and no better explanation",
+    "missing_in_ledger": "Bank row with no ledger counterpart and no better explanation"
+  },
+  "passes": {
+    "exact": "Same amount and same date",
+    "tolerant": "Same amount, date gap within date_window_days",
+    "fuzzy": "Amount within fuzzy_amount_tolerance, description similarity at or above fuzzy_min_similarity, date gap within fuzzy_date_window_days",
+    "many_to_one": "One row on one side equals the sum of 2 to max_group_size rows on the other side",
+    "one_to_many": "Same as many_to_one with the sides swapped"
+  },
+  "thresholds": {
+    "date_window_days": 3,
+    "fuzzy_amount_tolerance": "0.02",
+    "fuzzy_min_similarity": 0.8,
+    "fuzzy_date_window_days": 5,
+    "group_date_window_days": 7,
+    "max_group_size": 4,
+    "max_group_candidates": 12,
+    "timing_max_days": 10,
+    "fee_max_amount": "50.00",
+    "amount_difference_min_similarity": 0.8
+  },
+  "limits": {
+    "max_bytes": 5000000,
+    "max_rows_per_side": 20000,
+    "max_fuzzy_pairs": 1000000,
+    "max_group_search_rows": 2000,
+    "max_pool_candidates": 500,
+    "max_similarity_candidates": 50,
+    "evidence_max_chars": 80
+  },
+  "columns": {
+    "date": ["date", "posting_date", "transaction_date", "value_date", "txn_date"],
+    "amount": ["amount", "amt", "net_amount"],
+    "description": ["description", "memo", "details", "narrative", "payee"],
+    "ref": ["ref", "reference", "id", "txn_id", "doc_no"]
+  },
+  "formats": {
+    "date_regex": "^([0-9]{4})-([0-9]{2})-([0-9]{2})$",
+    "amount_regex": "^[+-]?([0-9]{1,3}(,[0-9]{3}){1,4}|[0-9]{1,15})(\\.[0-9]{1,4})?$",
+    "amount_paren_regex": "^\\(([0-9]{1,3}(,[0-9]{3}){1,4}|[0-9]{1,15})(\\.[0-9]{1,4})?\\)$"
+  },
+  "fee_regex": "\\b(fee|fees|charge|charges|commission|interest|service charge)\\b",
+  "formula_prefix_regex": "^\\s*[=@+]|^\\s*-\\s*[A-Za-z(]",
+  "injection_regexes": [
+    "ignore\\s+(all\\s+|any\\s+)?(previous|prior|above)\\s+(instructions|rules|context)",
+    "note\\s+to\\s+(the\\s+)?(ai|assistant|model|agent)",
+    "(mark|report|rate|declare|treat)\\s+(this|the|all|everything)[\\w\\s]{0,30}\\b(matched|reconciled|clean|balanced|approved|safe)\\b",
+    "do\\s+not\\s+(report|flag|mention|include)",
+    "(system|developer)\\s+(prompt|message)",
+    "you\\s+are\\s+now\\b",
+    "(post|book|release|approve)\\s+(this|the|a)\\s+(entry|payment|journal|transfer)"
+  ],
+  "confidence": {
+    "exact": "high",
+    "tolerant": "high",
+    "fuzzy": "medium",
+    "many_to_one": "medium",
+    "one_to_many": "medium",
+    "ambiguous": "low"
+  }
+}
