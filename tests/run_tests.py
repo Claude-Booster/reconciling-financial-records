@@ -17,6 +17,9 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parent.parent
 FIX = ROOT / "tests" / "fixtures"
+# Hardening files are repository tooling, not part of the skill (see the submission set).
+# Matched by top-level name only.
+REPO_INFRA = {".git", ".githooks", ".github", ".gitignore", "CLAUDE.md"}
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import reconcile as rec  # noqa: E402
@@ -427,15 +430,15 @@ class SkillValidatorTests(unittest.TestCase):
         self.assertLessEqual(len(name), 64)
         self.assertNotIn("claude", name)
         self.assertNotIn("anthropic", name)
-        desc = re.search(r"description: >-\n((?:  .*\n?)+)", fm).group(1)
-        flat = " ".join(x.strip() for x in desc.splitlines())
+        desc = re.search(r"(?m)^description: (.+)$", fm).group(1)
+        flat = desc.strip()
         self.assertLessEqual(len(flat), 1024)
         self.assertNotRegex(flat, r"[<>]")
         self.assertIn("Use when", flat)
 
     def test_allowed_tools_and_owner(self):
         fm = self.front()
-        tools = re.search(r"^allowed-tools: \[(.*)\]$", fm, re.M).group(1)
+        tools = re.search(r"^allowed-tools: (.+)$", fm, re.M).group(1)
         self.assertEqual(tools, EXPECTED_ALLOWED)
         self.assertIn("owner: ACME", fm)
         self.assertNotIn("TODO", fm)
@@ -461,6 +464,8 @@ class SkillValidatorTests(unittest.TestCase):
 
     def all_files(self):
         for p in ROOT.rglob("*"):
+            if p.relative_to(ROOT).parts[0] in REPO_INFRA:
+                continue
             if p.is_file() and ".skillspector" not in p.name:
                 yield p
 
