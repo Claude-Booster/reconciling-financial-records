@@ -1,18 +1,16 @@
 ---
 name: reconciling-financial-records
-description: >-
-  Reconciles two financial datasets (such as bank statement vs ledger) by matching transactions, surfacing discrepancies, and proposing categorized explanations, with a deterministic audit trail. Use when the user needs to reconcile accounts, match transactions, or investigate ledger discrepancies.
+description: Reconciles two financial datasets (such as bank statement vs ledger) by matching transactions, surfacing discrepancies, and proposing categorized explanations, with a deterministic audit trail. Use when the user needs to reconcile accounts, match transactions, or investigate ledger discrepancies.
 license: MIT
-allowed-tools: [Read, Write, Glob, Bash]
+allowed-tools: Read, Write, Glob, Bash
 metadata:
   version: 0.1.0
   category: Finance / Accounting
   maturity: beta
   owner: ACME
   deployment: Local-first
-  tags: [finance, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity]
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+  tags: "finance, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Reconciling Financial Records
