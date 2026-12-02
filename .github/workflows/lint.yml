@@ -8,6 +8,6 @@ on:
 
 jobs:
   lint:
-    uses: fredman08/ci-workflows/.github/workflows/lint.yml@v1
+    uses: fredman08/ci-workflows/.github/workflows/lint.yml@7cc06cdeff1f0e2478ff59eed72bbfd2e14bd67a # v1
     with:
       soft-fail: true   # report-only by default; set false for a hard gate once the repo is clean
