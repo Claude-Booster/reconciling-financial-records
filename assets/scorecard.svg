@@ -16,7 +16,7 @@
     <text x="450" y="222" font-size="16" text-anchor="middle">0 findings, risk 0</text>
     <text x="740" y="160" font-size="54" font-weight="700" text-anchor="middle">6</text>
     <text x="740" y="200" font-size="16" text-anchor="middle">eval scenarios</text>
-    <text x="40" y="275" font-size="13">Scan: SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree</text>
+    <text x="40" y="275" font-size="13">Scan: SkillSpector 2.13.9, static and LLM stages (claude_cli provider), run alone on the release tree</text>
     <text x="40" y="293" font-size="13">of this repository: 0 findings, risk 0 (SAFE), no baseline. Self-run scan, not an NVIDIA review or certification.</text>
   </g>
 </svg>
